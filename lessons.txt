@@ -1,0 +1,15 @@
+1. learn clean architecture
+
+// servie should handle business logic 
+   -> it should determine what should the program do
+   -> it should not do sql queries in the database
+
+// repository layer should handle all the sql queries
+
+// use sql transactions wherever possible for atomicity
+
+
+// handler : parse the req, call the service
+// service -> does business logics -> calles the repository -> does queries
+
+all the funcs should return either err or (data, err)
